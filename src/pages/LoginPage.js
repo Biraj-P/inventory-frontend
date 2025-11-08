@@ -46,11 +46,10 @@ function LoginPage() {
             // 4. On Success: Save the token and navigate
             if(response.data.token) {
                 localStorage.setItem('token', response.data.token);
-                // TODO - Create /dashboard route after login
-                //For now, just log success
+                
                 console.log('Login successful, Token saved');
-                alert('Login Successful! You will be redirected to dashboard.');
-                //navigate('/dashboard'); - TODO
+                
+                navigate('/dashboard');
             }
         } catch (err) {
             // 5. On failure- show an error message
